@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Try Style — Experimente roupas em RA</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <script type="module" src="https://unpkg.com/@google/model-viewer@1.16.0/dist/model-viewer.min.js"></script>
+</head>
+
+<body>
+  <div class="container">
+    <header>
+      <div class="logo-box">
+        <img src="img/logo.png" alt="">
+      </div>
+      <div class="logo">
+        <div class="brand">Try Style</div>
+        <div class="tag">Moda — experimente roupas em RA</div>
+      </div>
+    </header>
+
+    <main class="hero">
+      <section class="card intro">
+        <h1>Vista-se sem sair de casa</h1>
+        <p>Experimente roupas em realidade aumentada, veja caimento, estilo e combinações de um jeito moderno e delicado.</p>
+
+        <div class="cta">
+          <button class="btn" id="try-ar">Experimentar em RA</button>
+          <button class="btn secondary" id="ver-colecao">Ver coleção</button>
+        </div>
+
+        <div class="product-list">
+          <div class="product" data-src="https://modelviewer.dev/shared-assets/models/Astronaut.glb">
+            <strong>Vestido Aurora</strong>
+            <small>Leve e elegante</small>
+          </div>
+          <div class="product" data-src="https://modelviewer.dev/shared-assets/models/Astronaut.glb">
+            <strong>Jaqueta Urban</strong>
+            <small>Estilo casual</small>
+          </div>
+          <div class="product" data-src="https://modelviewer.dev/shared-assets/models/Astronaut.glb">
+            <strong>Camisa Classic</strong>
+            <small>Conforto e sofisticação</small>
+          </div>
+        </div>
+      </section>
+
+      <aside class="card viewer-wrap">
+        <model-viewer
+          id="mv"
+          src="https://modelviewer.dev/shared-assets/models/Astronaut.glb"
+          alt="Modelo 3D de roupa"
+          ar
+          ar-modes="webxr scene-viewer quick-look"
+          camera-controls
+          shadow-intensity="0.5"
+          exposure="1">
+        </model-viewer>
+
+        <div class="viewer-controls">
+          <div class="hint">Toque no ícone de RA 📱 no canto do visualizador para ativar.</div>
+          <div class="buttons">
+            <button class="btn secondary" id="rotate">Auto-rotacionar</button>
+            <button class="btn" id="open-ar">Abrir RA</button>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <footer>
+      © <strong>Try Style</strong> — Moda com tecnologia.
+    </footer>
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
